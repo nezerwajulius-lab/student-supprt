@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><STrong>UNEB UACE 2026 Candidate Support Portal | Help Desk</STrong></title>
+  <link rel="stylesheet" href="stylesheet.css" />
+  <a href="https://uneb.ac.ug" target="_blank" rel="noopener noreferrer">
+    <button type="button" class="uneb-btn">UNEB SITE</button>
+</a>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="portal-title">UNEB UACE 2026 Candidate Support Portal</h1>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+          <li><a href="helpdesk.html" class="active">Help Desk</a></li>
+          <li><a href="guidelines.html">Exam Guidelines</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="card" aria-labelledby="helpdesk-heading">
+      <h2 id="helpdesk-heading">Candidate &amp; Parent Help Desk Enquiry Form</h2>
+      <p>
+        Submit your question or concern below. Required fields are marked with an asterisk (<strong>*</strong>).
+      </p>
+
+      <form class="enquiry-form" action="#" method="post">
+        <div class="form-group">
+          <label for="full-name">Full Name *</label>
+          <input type="text" id="full-name" name="full_name" required placeholder="e.g., Nezerwa jules" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required placeholder="e.g., me@example.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="telephone">Telephone Number *</label>
+          <input type="tel" id="telephone" name="telephone" required placeholder="e.g., +256 777 327822" />
+        </div>
+
+        <div class="form-group">
+          <label for="index-number">UACE Index Number *</label>
+          <!--
+            Pattern explanation: ^U[0-9]{4}/[0-9]{3}$
+            - Starts with the letter 'U' (indicating UACE).
+            - Followed by exactly 4 digits ([0-9]{4}) representing the examination centre number.
+            - Followed by a forward slash '/'.
+            - Ends with exactly 3 digits ([0-9]{3}) representing the candidate number (e.g., U1234/501).
+          -->
+          <input
+            type="text"
+            id="index-number"
+            name="index_number"
+            required
+            pattern="^U[0-9]{4}/[0-9]{3}$"
+            title="Format: U followed by 4 centre digits, a slash, and 3 candidate digits (e.g., U1234/501)"
+            placeholder="e.g., U1234/501"
+          />
+          <span class="hint">Format: U + 4 centre digits + / + 3 candidate digits (e.g., U1234/501).</span>
+        </div>
+
+        <div class="form-group">
+          <label for="district">District *</label>
+          <select id="district" name="district" required>
+            <option value="">-- Select a District --</option>
+            <option value="Kampala">Kampala</option>
+            <option value="Wakiso">Wakiso</option>
+            <option value="Mukono">Mukono</option>
+            <option value="Jinja">Jinja</option>
+            <option value="Mbarara">Mbarara</option>
+            <option value="Gulu">Gulu</option>
+          </select>
+        </div>
+
+        <fieldset class="fieldset-group">
+          <legend>Enquirer Type *</legend>
+          <div class="inline-options">
+            <label>
+              <input type="radio" name="enquirer_type" value="Candidate" required />
+              Candidate
+            </label>
+            <label>
+              <input type="radio" name="enquirer_type" value="Parent" />
+              Parent
+            </label>
+            <label>
+              <input type="radio" name="enquirer_type" value="School" />
+              School
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset-group">
+          <legend>Topic of Enquiry (Select all that apply)</legend>
+          <div class="inline-options">
+            <label>
+              <input type="checkbox" name="topics[]" value="Timetable & Dates" />
+              Timetable &amp; Dates
+            </label>
+            <label>
+              <input type="checkbox" name="topics[]" value="Permitted Items" />
+              Permitted Items
+            </label>
+            <label>
+              <input type="checkbox" name="topics[]" value="Malpractice Report" />
+              Malpractice Report
+            </label>
+            <label>
+              <input type="checkbox" name="topics[]" value="Registration & Index" />
+              Registration &amp; Index
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">Enquiry / Report Message *</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+            placeholder="Provide full details of your question or report..."
+          ></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">Submit Enquiry</button>
+          <a
+            href="https://uneb.ac.ug"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-uneb-site"
+          >
+            UNEB SITE
+          </a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>UNEB UACE 2026 Candidate Support Portal</strong></p>
+      <p>Physical Address: Plot 35, Martyrs' Way, Ntinda, Kampala, Uganda</p>
+      <p>Contact: Toll-Free / Support Desk via <a href="helpdesk.html"><strong>Help Desk</strong></a> | info@uneb.ac.ug</p>
+      <p>&copy; 2026 Uganda National Examinations Board (UNEB). All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
